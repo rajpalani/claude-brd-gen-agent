@@ -1,0 +1,22 @@
+# BRD Generation Agent Dependencies
+
+# Claude Agent SDK for autonomous BRD generation
+claude-agent-sdk>=0.1.0
+
+# Environment variable loading from .env files
+python-dotenv>=1.0.0
+
+# MCP Server Framework (provides mcp.server.fastmcp)
+fastmcp>=2.12.0
+
+# PDF generation and image processing
+reportlab>=4.4.0
+pillow>=11.0.0
+
+# Web frontend for BRD generation
+fastapi>=0.115.0
+uvicorn>=0.32.0
+
+# Standard library imports (no additional packages needed):
+# - asyncio, os, json, time, pathlib, typing, sys, argparse
+# - logging, subprocess, tempfile, datetime, threading, re
